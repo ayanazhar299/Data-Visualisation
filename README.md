@@ -1,24 +1,36 @@
-# Data Visualization (SAT & Cricket) with matplotlib
+# 📊 Data Visualization with Matplotlib
 
-This mini project demonstrates **bar charts** and **histograms** using `matplotlib` on two small datasets:
-- **SAT scores** (students + scores)
-- **Cricket stats** (players + runs/wickets/matches)
+A beginner-friendly project demonstrating **bar charts** and **histograms** using Python, `matplotlib`, and `pandas`.  
+Datasets include **SAT scores** (with Aayan’s score 😎) and **Cricket stats** (runs, wickets, matches).  
 
-> One chart per figure, no custom colors; uses default `matplotlib` settings.
+---
+
+## ✨ Features
+- 📘 **SAT Dataset**
+  - Histogram of all scores
+  - Bar chart of **Top N students**
+- 🏏 **Cricket Dataset**
+  - Bar chart of **Top players** (by Runs, Wickets, or Matches)
+  - Histogram of distribution (Runs/Wickets/Matches)
+- 🖼 Charts saved automatically as PNG files in `outputs/`
 
 ---
 
 ## 📦 Setup
+
 ```bash
-# 1) Open this folder in VS Code
-# 2) Create & activate a virtual environment
+# Clone the repository
+git clone https://github.com/<username>/data-visualization.git
+cd data-visualization
+
+# Create and activate virtual environment
 python -m venv .venv
 # Windows
 .venv\Scripts\activate
 # macOS/Linux
-# source .venv/bin/activate
+source .venv/bin/activate
 
-# 3) Install dependencies
+# Install dependencies
 pip install -r requirements.txt
 ```
 
@@ -83,4 +95,4 @@ git push -u origin main
 
 ---
 
-Made for Aayan's Month 1 GitHub plan.
+Made with ❤️ by Aayan as part of his GitHub Growth Plan (Month 1) 🚀
